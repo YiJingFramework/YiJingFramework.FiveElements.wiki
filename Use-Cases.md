@@ -33,7 +33,7 @@ Console.WriteLine();
 // Output: Fire1 Melts Metal3!
 ```
 
-# to do calculation on yin-yangs
+# to use the relationship between elements
 ```csharp
 FiveElement water = wood.GetElement(FiveElementsRelationship.GeneratingMe);
 // water generates wood.
