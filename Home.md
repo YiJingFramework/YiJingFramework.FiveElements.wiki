@@ -2,6 +2,6 @@ Welcome to the `YiJingFramework.FiveElements` wiki!
 
 `YiJingFramework.FiveElements` is one of the package in the `YiJingFramework` library group.
 
-This package makes it easier to derive from a painting and compare two paintings.
+This package provides the basic support of the five elements.
 
 [Here](./Use-Cases) are some use cases of this package.
